@@ -1,0 +1,69 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.env
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# Model files (large — store separately)
+*.h5
+*.tflite
+seizure_cnn_final/
+*.pb
+
+# Dataset (too large for GitHub)
+*.edf
+*.edf.gz
+chb-mit*/
+batterydataset*/
+
+# Vivado generated files
+*.runs/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.sim/
+*.xpr.bak
+*.jou
+*.log
+*.str
+*.bits
+vivado_*.backup.*
+.Xil/
+*.dcp
+*.bit
+*.ltx
+
+# Vitis
+*.sdk/
+*.hdf
+RemoteSystemsTempFiles/
+.metadata/
+.recommenders/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Large output files
+*.vcd
+*.wdb
+*.wcfg
